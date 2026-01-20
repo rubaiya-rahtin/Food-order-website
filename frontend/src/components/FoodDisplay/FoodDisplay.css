@@ -1,0 +1,129 @@
+.food-display {
+  margin-top: 30px;
+  margin-bottom: 50px;
+}
+
+.food-display h2 {
+  color: #3e3e3e;
+  font-size: 32px;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+/* Category Filter */
+.food-display-categories {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.category-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  background-color: #f9f9f9;
+  border: 2px solid transparent;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.category-item img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.category-item p {
+  font-size: 13px;
+  color: #3e3e3e;
+  font-weight: 500;
+}
+
+.category-item:hover {
+  background-color: #fff4f2;
+  border-color: tomato;
+  transform: translateY(-2px);
+}
+
+.category-item.active {
+  background-color: #ffe9e6;
+  border-color: tomato;
+}
+
+.category-item.active p {
+  color: tomato;
+  font-weight: 600;
+}
+
+/* Food Items Grid */
+.food-display-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+@media (max-width: 1024px) {
+  .food-display-list {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+  }
+
+  .food-display h2 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .food-display-list {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+  }
+
+  .food-display h2 {
+    font-size: 22px;
+  }
+
+  .food-display-categories {
+    gap: 12px;
+  }
+
+  .category-item {
+    padding: 8px 12px;
+  }
+
+  .category-item img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .category-item p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .food-display-list {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+  }
+
+  .food-display h2 {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+  .food-display-categories {
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+}
+

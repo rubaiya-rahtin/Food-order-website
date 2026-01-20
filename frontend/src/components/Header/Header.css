@@ -1,0 +1,123 @@
+.header{
+    height: 34vw;
+    margin: 30px auto;
+    background-image: url('/header_img.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.header-contents{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1.5vw;
+    max-width: 50%;
+    bottom: 10%;
+    left: 3%;
+    animation: slideIn 0.8s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.header-contents h2{
+    font-weight: 600;
+    color: white;
+    font-size: max(4.5vw, 22px);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.header-contents p{
+    color: white;
+    font-size: max(1vw, 14px);
+    line-height: 1.5;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.header-contents button{
+    border: none;
+    color: #3e3e3e;
+    font-weight: 600;
+    padding: max(1vw, 12px) max(2.3vw, 25px);
+    background-color: white;
+    font-size: max(1vw, 14px);
+    cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.header-contents button:hover {
+    background-color: #fff4f2;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
+
+.header-contents button:active {
+    transform: translateY(-1px);
+}
+
+@media (max-width: 768px) {
+    .header {
+        height: 50vw;
+    }
+
+    .header-contents {
+        max-width: 70%;
+        gap: 12px;
+    }
+
+    .header-contents h2 {
+        font-size: max(3.5vw, 18px);
+    }
+
+    .header-contents p {
+        font-size: max(0.8vw, 12px);
+    }
+
+    .header-contents button {
+        padding: 10px 20px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        height: 60vw;
+        margin: 15px auto;
+    }
+
+    .header-contents {
+        max-width: 80%;
+        bottom: 8%;
+        left: 2%;
+        gap: 10px;
+    }
+
+    .header-contents h2 {
+        font-size: max(3vw, 16px);
+    }
+
+    .header-contents p {
+        font-size: max(0.7vw, 11px);
+    }
+
+    .header-contents button {
+        padding: 8px 16px;
+        font-size: 11px;
+    }
+}
